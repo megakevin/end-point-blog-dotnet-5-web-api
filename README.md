@@ -1,8 +1,8 @@
-This is a demo application for a blog post about developing Web APIs with .NET 5 and ASP.NET Core.
+This is an updated .NET 11 version of a demo application originally built for a blog post about developing Web APIs with .NET 5 and ASP.NET Core.
 
 Requires:
-1. .NET 5
-2. `dotnet tool install --global dotnet-ef`
+1. .NET 11 SDK
+2. `dotnet tool install --global dotnet-ef --version 11.0.0`
 3. PostgreSQL database called `vehicle_quotes` accessible with username `vehicle_quotes` and password `password`.
 
 If Docker is installed. You can create a new PostgreSQL instance with:
